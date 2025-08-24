@@ -1,0 +1,20 @@
+```python
+import random
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+print("Random numbers:", numbers)
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+random_color = random.choice(colors)
+print("Random color:", random_color)
+
+random_float = random.uniform(1.0, 10.0)
+print("Random float:", random_float)
+
+random_int = random.randint(100, 200)
+print("Random integer:", random_int)
+
+random_string = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz', k=10))
+print("Random string:", random_string)
+```
